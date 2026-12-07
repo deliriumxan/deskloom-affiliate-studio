@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "purple-cozy",
+    "title": "Purple Gaming Setup: 3 Ideen für gemütliches Licht",
+    "subtitle": "So wird RGB warm und ruhig",
+    "hue": "violet",
+    "label": "PURPLE & COZY",
+    "description": "RGB-Licht, warmes Arbeitslicht und weniger Kabel: drei Ideen für dein gemütliches Gaming-Setup. #GamingSetup #PurpleAesthetic #DeskInspo #Werbung"
+  },
+  {
+    "slug": "clean-desk",
+    "title": "Clean Desk: Weniger Kabel, mehr Fokus",
+    "subtitle": "3 Ideen für klare Tischflächen",
+    "hue": "sage",
+    "label": "CLEAN DESK",
+    "description": "Mehr Ordnung ohne Neukauf: Kabelzonen, Ladestation und freie Fläche. Unsere Checkliste erklärt die Schritte. #DeskSetup #Kabelmanagement #GamingDesk #Werbung"
+  },
+  {
+    "slug": "budget-upgrade",
+    "title": "Gaming Desk Glow-Up ohne Großshopping",
+    "subtitle": "Verbessern, bevor du neu kaufst",
+    "hue": "peach",
+    "label": "BUDGET GLOW-UP",
+    "description": "Dein Gaming-Zimmer braucht nicht jedes Gadget. Drei gezielte Verbesserungen mit dem, was du besitzt. #BudgetSetup #DeskIdeas #GamingZimmer #Werbung"
+  },
+  {
+    "slug": "streamer-starter",
+    "title": "Streamer Setup: Starte mit gutem Ton",
+    "subtitle": "Ton vor RGB und teuren Extras",
+    "hue": "blue",
+    "label": "CREATOR DESK",
+    "description": "Mikrofonposition, Raumhall und weiches Licht: die Basics für ein einfaches Creator Setup. #StreamerSetup #ContentCreator #Werbung"
+  },
+  {
+    "slug": "small-space",
+    "title": "Kleiner Schreibtisch? Diese 3 Tricks helfen",
+    "subtitle": "Mehr Fläche ohne größere Möbel",
+    "hue": "lilac",
+    "label": "SMALL ROOM",
+    "description": "Wenig Platz? Nutze die Höhe, reduziere Chaos und plane bessere Tischbeleuchtung. #SmallDesk #RoomIdeas #GamingSetup #Werbung"
+  },
+  {
+    "slug": "rgb-vs-warm",
+    "title": "RGB vs. warmes Licht: Die cleane Mischung",
+    "subtitle": "Mehr Tiefe, weniger Blendung",
+    "hue": "amber",
+    "label": "LIGHTING GUIDE",
+    "description": "Farbakzente ohne übertriebenes RGB: mit Arbeitslicht und indirekter Beleuchtung. #RGBSetup #DeskLighting #CozyRoom #Werbung"
+  },
+  {
+    "slug": "desk-audio",
+    "title": "Mikrofon rauscht? Prüfe diese 3 Dinge",
+    "subtitle": "Position, Pegel und Störquellen",
+    "hue": "blue",
+    "label": "AUDIO DESK",
+    "description": "Verbessere deinen Ton durch Abstand, Eingangspegel und weniger Störgeräusche. #StreamingAudio #MicrophoneSetup #CreatorDesk #Werbung"
+  },
+  {
+    "slug": "mouse-buying",
+    "title": "Gaming-Maus kaufen? Nicht nur auf DPI schauen",
+    "subtitle": "Griffstil wichtiger als Hype",
+    "hue": "peach",
+    "label": "GEAR GUIDE",
+    "description": "Form, Gewicht und Verbindung: Drei Kriterien vor der nächsten Gaming-Maus. #GamingMouse #PCSetup #GamingGear #Werbung"
+  },
+  {
+    "slug": "monitor-placement",
+    "title": "Monitor richtig stellen: 3 einfache Checks",
+    "subtitle": "Abstand, Spiegelungen und Höhe",
+    "hue": "sage",
+    "label": "DESK COMFORT",
+    "description": "Dein Bildschirm kann angenehmer stehen: Prüfe Höhe, Licht und Abstand. #DeskErgonomics #MonitorSetup #HomeOffice #Werbung"
+  },
+  {
+    "slug": "desk-checklist",
+    "title": "Bevor du Zubehör kaufst: diese Checkliste",
+    "subtitle": "Drei Fragen gegen Fehlkäufe",
+    "hue": "violet",
+    "label": "START HERE",
+    "description": "Was stört dich? Was hast du schon? Passt das neue Produkt? Erst prüfen, dann kaufen. #SetupChecklist #DeskIdeas #BudgetDesk #Werbung"
+  }
+]
